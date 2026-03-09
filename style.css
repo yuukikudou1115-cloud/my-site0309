@@ -1,0 +1,22 @@
+body {
+    font-family: 'Yu Gothic', sans-serif;
+    text-align: center;
+    background-color: #fff8f0;
+    color: #333;
+}
+
+header {
+    background-color: #ffe4c4;
+    padding: 20px;
+}
+
+main img {
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 0.8em;
+    color: #555;
+}
